@@ -92,7 +92,7 @@ curl -b ck -F 'file=@rtlplayground-*.bin' http://<交换机IP>/upload
 
 **限制与注意事项**
 
-- 文件 ≤ **4608 字节**，超过会被固件直接拒绝（HTTP 400）
+- 文件 ≤ **4400 字节**（实测约 4395，含 multipart 开销），超过会被固件直接拒绝（HTTP 400）
 - 必须是 `multipart/form-data` 表单上传；直接 POST 裸文件会 400
 - 主题样式**追加**在内置样式之后，覆盖内置规则需要 `!important`
 - 不要引用外部图片/字体，设备访问不到外网
